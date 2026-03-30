@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output files
+*.json
+!example_bundle.json
+
+# Downloaded taxonomy Database
+nucc_taxonomy.csv
+
+# Virtual environments
+venv/
+.env
+
+# Editor files
+.vscode/
+.idea/
